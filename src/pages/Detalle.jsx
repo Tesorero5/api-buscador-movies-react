@@ -64,11 +64,6 @@ function Detalle() {
           <Link className="detalle__brand" to="/">
             Es<span className="detalle__brand-accent">Cine</span>
           </Link>
-          <nav className="detalle__nav" aria-label="Navegación principal">
-            <Link className="detalle__nav-link" to="/">
-              Inicio
-            </Link>
-          </nav>
         </div>
       </header>
 

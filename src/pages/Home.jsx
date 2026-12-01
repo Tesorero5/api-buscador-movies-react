@@ -18,10 +18,6 @@ function Home() {
           <span className="home__brand">
             Es<span className="home__brand-accent">Cine</span>
           </span>
-          <nav className="home__nav" aria-label="Navegación principal">
-            <span className="home__nav-item home__nav-item--active">Inicio</span>
-            <span className="home__nav-item">Explorar</span>
-          </nav>
         </div>
       </header>
 
